@@ -124,7 +124,7 @@ Thumbs.db
 *.txt
 !common_usernames.txt
 !requirements.txt
-!需求.md
+需求.md
 !新增加功能.md
 
 # Test files (preserving main test files)
