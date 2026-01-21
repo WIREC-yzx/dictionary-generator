@@ -1,0 +1,7 @@
+pypinyin>=0.49.0
+tqdm>=4.66.1
+colorama>=0.4.6
+PySide6>=6.6.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+psutil>=5.9.0
