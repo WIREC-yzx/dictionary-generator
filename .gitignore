@@ -89,10 +89,14 @@ __pypackages__/
 *.swp
 *.swo
 
-# Env
+# Virtual Environments
 .env
 venv/
 env/
+ENV/
+.venv/
+env.bak/
+.ENV/
 
 # OS generated files
 .DS_Store
@@ -103,11 +107,41 @@ env/
 ehthumbs.db
 Thumbs.db
 
-# Generated dictionaries
+# Python local config
+.pydev_project
+.vscode
+
+# IDE-specific files
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Dictionaries output (keeping sample files)
 *.txt
 !common_usernames.txt
 !requirements.txt
+!需求.md
+!新增加功能.md
 
-# Test files
+# Test files (preserving main test files)
 test_*.py
-test_*.txt
+!test_simple.py
+!test_enhanced_features.py
+!test_enhanced_gui.py
+!test_site_features.py
+!test_username_types.py
+!test_birthday_formats.py
+!test_final_username_features.py
+!test_final_birthday_validation.py
+!test_exact_count_fix.py
+!test_gui_exact_count_demo.py
+!test_all_tabs_count_control.py
+
+# Compiled Python files in subdirectories
+**/__pycache__/
+**/*.pyc
+**/*.pyo
